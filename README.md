@@ -1,8 +1,8 @@
 # Práctica de Interfaces Multimodales: micrófono y cámara en Unity
 
-![Demostración](./GIFs/1.gif)
+![Demostración](./GIFs/captura.gif)
 
-El GIF muestra cómo se ve la imagen de la cámara en la pantalla de la escena. No se oye el micrófono porque el formato GIF no admite audio.
+El GIF muestra cómo se ve la imagen de la cámara en la pantalla de la escena.
 
 ## Escena
 
